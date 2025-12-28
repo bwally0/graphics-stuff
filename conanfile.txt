@@ -1,0 +1,11 @@
+[requires]
+glfw/3.4
+opengl/system
+glad/2.0.8
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[layout]
+cmake_layout

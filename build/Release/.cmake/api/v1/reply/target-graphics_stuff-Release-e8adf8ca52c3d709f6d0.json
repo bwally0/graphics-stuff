@@ -1,0 +1,399 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "graphics_stuff"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 17,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 15,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-m64 -O3 -DNDEBUG"
+				},
+				{
+					"fragment" : "-std=gnu++20"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "/home/brendan/graphics_stuff/include"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "/home/brendan/.conan2/p/glfw0c7a23ffa6224/p/include"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "/home/brendan/.conan2/p/glad526770aa34bef/p/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "20"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"id" : "graphics_stuff::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-m64 -O3 -DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-m64",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-L/home/brendan/.conan2/p/glfw0c7a23ffa6224/p/lib",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-L/home/brendan/.conan2/p/glad526770aa34bef/p/lib",
+				"role" : "libraryPath"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/brendan/.conan2/p/glfw0c7a23ffa6224/p/lib:/home/brendan/.conan2/p/glad526770aa34bef/p/lib",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/brendan/.conan2/p/glfw0c7a23ffa6224/p/lib/libglfw3.a",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lm",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lrt",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lSM",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-luuid",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-res",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-ewmh",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-composite",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-present",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-glx",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-dri2",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-cursor",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-dri3",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-util",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-xinerama",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-xfixes",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-sync",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-shape",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-render-util",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-render",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-randr",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-keysyms",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-image",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-shm",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-icccm",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb-xkb",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXxf86vm",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXv",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXtst",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXss",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXRes",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXrender",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXrandr",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXpm",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXmuu",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXmu",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxkbfile",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXinerama",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXi",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXext",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXdmcp",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXdamage",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXfixes",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXcursor",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXcomposite",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXaw7",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXt",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lXau",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lICE",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lfontenc",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lX11-xcb",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lxcb",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lX11",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-lGL",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/brendan/.conan2/p/glad526770aa34bef/p/lib/libglad.a",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libGLX.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libOpenGL.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "graphics_stuff",
+	"nameOnDisk" : "graphics_stuff",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/Mesh.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/Shader.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}
